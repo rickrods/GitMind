@@ -44,5 +44,6 @@ vercel.json
 *.tsbuildinfo
 next-env.d.ts
 
-# Gemini
-Gemini.md
+# Agent File
+AGENT.md
+
